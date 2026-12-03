@@ -148,4 +148,12 @@ h1 {
     margin-right: auto;   /* Automatically calculates right margin */
     width: 50%;
     height: auto;
-  }
+ 
+}
+  .pageTitle {
+    display: block;       /* Changes the image from inline to block */
+    margin-left: auto;    /* Automatically calculates left margin */
+    margin-right: auto;   /* Automatically calculates right margin */
+    width: 30%;
+    height: auto;
+}
