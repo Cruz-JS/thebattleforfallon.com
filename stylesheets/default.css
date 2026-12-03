@@ -158,6 +158,7 @@ h1 {
     display: block;       /* Changes the image from inline to block */
     margin-left: auto;    /* Automatically calculates left margin */
     margin-right: auto;   /* Automatically calculates right margin */
-    width: 30%;
+    margin-bottom: 30px;
+    width: 20%;
     height: auto;
 }
